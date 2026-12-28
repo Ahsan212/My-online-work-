@@ -189,9 +189,18 @@ document.getElementById('loginmessage').innerText=
 email ? 'Demo login only. Real login is not active.' : 'Enter your email.';
 
 }
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPABASE_URL = "https://yhhmttwurkdbeunyahgu.supabase.co";
+const SUPABASE_KEY = "اپنی_Publishable_Key_یہاں_لگائیں";
 
+const supabaseClient = supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
 </script>
-
+</script>
+"sb_publishable_0bf2KFjE1rvGzPCs6jnkeA_rhnoh68M"
 </body>
 
 </html>
